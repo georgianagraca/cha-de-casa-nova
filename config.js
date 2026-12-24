@@ -80,12 +80,12 @@ var CONFIG = {
   whatsapp: {
     numero: "5583996120303",
     mensagem:
-      "Oi, Gi! Aqui é {nome} 💛\n" +
+      "Oi, Gi! Aqui é {nome}!\n" +
       "Acabei de te presentear no seu chá de casa nova com:\n" +
       "\n" +
       "{itens}\n" +
       "\n" +
-      "Boa viagem para você e para Capitu! Que essa nova jornada seja incrível 🚗🐾"
+      "Boa viagem para você e para Capitu! Que essa nova jornada seja incrível!"
   },
 
   /* ------------------------------------------------------------------------
