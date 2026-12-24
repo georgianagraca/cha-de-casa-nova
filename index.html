@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Chá de Casa Nova de Gi</title>
+  <meta name="description" content="Escolha um presente para a casa nova da Gi em Brasília e envie o valor por Pix.">
+  <meta name="theme-color" content="#FFF6EA">
+
+  <!-- Prévia do link quando ele for compartilhado no WhatsApp -->
+  <meta property="og:title" content="Chá de Casa Nova de Gi 🏡">
+  <meta property="og:description" content="Gi está de mudança para Brasília! Escolha um presente e envie o valor por Pix 💛">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Desenhos reutilizáveis (patinha e casinha) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="patinha" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="16" rx="5.2" ry="4.4"/>
+      <ellipse cx="5.2" cy="10.2" rx="2.2" ry="2.8"/>
+      <ellipse cx="9.3" cy="6.2" rx="2.2" ry="2.9"/>
+      <ellipse cx="14.7" cy="6.2" rx="2.2" ry="2.9"/>
+      <ellipse cx="18.8" cy="10.2" rx="2.2" ry="2.8"/>
+    </symbol>
+  </svg>
+
+  <!-- ============ 1. TOPO ============ -->
+  <header class="topo">
+    <div class="topo-conteudo">
+      <svg class="ilustracao" viewBox="0 0 340 150" role="img" aria-label="Desenho de um carrinho na estrada seguindo patinhas até uma casa com um coração">
+        <!-- sol -->
+        <circle cx="292" cy="30" r="16" class="il-sol"/>
+        <!-- morrinhos -->
+        <path d="M0 112 C 60 84, 120 96, 170 104 S 280 84, 340 100 L340 150 L0 150 Z" class="il-morro"/>
+        <!-- estrada -->
+        <path d="M0 130 C 80 112, 170 140, 340 118 L340 150 L0 150 Z" class="il-estrada"/>
+        <path d="M8 134 C 90 118, 180 144, 334 124" class="il-faixa"/>
+        <!-- casinha -->
+        <g transform="translate(236 46)">
+          <rect x="6" y="30" width="68" height="50" rx="4" class="il-casa"/>
+          <path d="M0 34 L40 4 L80 34" class="il-telhado"/>
+          <rect x="31" y="52" width="18" height="28" rx="3" class="il-porta"/>
+          <circle cx="45" cy="67" r="1.6" class="il-sol"/>
+          <path d="M20 44 c-3-4-9-1-6 4 l6 6 6-6 c3-5-3-8-6-4z" class="il-coracao"/>
+          <rect x="54" y="42" width="12" height="12" rx="2" class="il-janela"/>
+          <rect x="58" y="10" width="8" height="16" class="il-casa"/>
+        </g>
+        <!-- patinhas no caminho -->
+        <g class="il-patas">
+          <use href="#patinha" x="120" y="110" width="11" height="11" transform="rotate(-12 125 115)"/>
+          <use href="#patinha" x="146" y="117" width="11" height="11" transform="rotate(8 151 122)"/>
+          <use href="#patinha" x="174" y="112" width="11" height="11" transform="rotate(-10 179 117)"/>
+          <use href="#patinha" x="202" y="117" width="11" height="11" transform="rotate(10 207 122)"/>
+        </g>
+        <!-- carrinho -->
+        <g transform="translate(30 92)" class="il-carro-grupo">
+          <path d="M6 22 L10 10 C 12 5, 16 3, 22 3 L46 3 C 52 3, 56 6, 59 11 L64 18 C 70 19, 74 21, 74 26 L74 30 L2 30 L2 26 C 2 24, 3 22, 6 22 Z" class="il-carro"/>
+          <path d="M16 10 C 17 7.5, 19 7, 22 7 L31 7 L31 18 L13 18 Z" class="il-vidro"/>
+          <path d="M35 7 L45 7 C 49 7, 52 9, 54 12 L57 18 L35 18 Z" class="il-vidro"/>
+          <circle cx="18" cy="30" r="6.5" class="il-roda"/>
+          <circle cx="58" cy="30" r="6.5" class="il-roda"/>
+          <circle cx="18" cy="30" r="2.4" class="il-calota"/>
+          <circle cx="58" cy="30" r="2.4" class="il-calota"/>
+        </g>
+      </svg>
+
+      <h1 id="titulo" class="titulo"></h1>
+      <p id="mensagem" class="mensagem"></p>
+      <a href="#presentes" id="botao-escolher" class="btn btn-principal btn-grande"></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ 2. COMO FUNCIONA ============ -->
+    <section class="secao como-funciona" aria-labelledby="como-titulo">
+      <h2 id="como-titulo" class="secao-titulo"></h2>
+      <ol id="passos" class="passos"></ol>
+      <p id="observacao" class="observacao"></p>
+    </section>
+
+    <div class="divisor" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><use href="#patinha"/></svg>
+      <svg viewBox="0 0 24 24"><use href="#patinha"/></svg>
+      <svg viewBox="0 0 24 24"><use href="#patinha"/></svg>
+    </div>
+
+    <!-- ============ 3. LISTA DE PRESENTES ============ -->
+    <section id="presentes" class="secao presentes" aria-labelledby="presentes-titulo">
+      <h2 id="presentes-titulo" class="secao-titulo" tabindex="-1"></h2>
+      <p id="presentes-subtitulo" class="secao-subtitulo"></p>
+
+      <div class="filtros-caixa">
+        <p class="filtros-rotulo" id="filtros-rotulo">Ver por categoria:</p>
+        <div id="filtros" class="filtros" role="group" aria-labelledby="filtros-rotulo"></div>
+      </div>
+
+      <div id="lista" class="lista"></div>
+    </section>
+  </main>
+
+  <!-- ============ 4. RODAPÉ ============ -->
+  <footer class="rodape">
+    <svg class="rodape-casa" viewBox="0 0 24 24" aria-hidden="true"><use href="#patinha"/></svg>
+    <h2 id="rodape-titulo" class="rodape-titulo"></h2>
+    <p id="rodape-texto" class="rodape-texto"></p>
+  </footer>
+
+  <!-- ============ BOTÃO FIXO DO CARRINHO ============ -->
+  <button type="button" id="barra-carrinho" class="barra-carrinho" aria-haspopup="dialog" aria-controls="painel">
+    <span class="barra-icone" aria-hidden="true">🛒</span>
+    <span class="barra-texto">
+      <span id="barra-qtd" class="barra-qtd">Carrinho vazio</span>
+      <span id="barra-total" class="barra-total">R$ 0,00</span>
+    </span>
+    <span class="barra-acao" aria-hidden="true">Ver carrinho ›</span>
+  </button>
+
+  <!-- ============ PAINEL DO CARRINHO ============ -->
+  <div id="painel-fundo" class="painel-fundo" hidden></div>
+  <div id="painel" class="painel" role="dialog" aria-modal="true" aria-labelledby="painel-titulo" hidden>
+    <div class="painel-topo">
+      <button type="button" id="painel-voltar" class="btn-topo btn-voltar">‹ Voltar</button>
+      <h2 id="painel-titulo" class="painel-titulo" tabindex="-1">Seu carrinho</h2>
+      <button type="button" id="painel-fechar" class="btn-topo btn-fechar" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <ol id="etapas" class="etapas" aria-label="Etapas">
+      <li data-etapa="1"><span class="etapa-num">1</span> Revisar</li>
+      <li data-etapa="2"><span class="etapa-num">2</span> Pagar</li>
+      <li data-etapa="3"><span class="etapa-num">3</span> Avisar</li>
+    </ol>
+    <div id="painel-corpo" class="painel-corpo"></div>
+    <div id="painel-rodape" class="painel-rodape"></div>
+  </div>
+
+  <!-- Avisos rápidos ("Adicionado ao carrinho", "Copiado!") -->
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
